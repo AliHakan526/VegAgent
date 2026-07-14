@@ -1,0 +1,242 @@
+/* Genel Ayarlar */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f4f0; /* Çok hafif yeşilimsi gri */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    max-width: 100vw;
+}
+
+/* Ana Konteynır */
+#container {
+    width: 450px;
+    height: 600px;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+/* Header */
+header {
+    background-color: #2d5a27; /* Koyu Yaprak Yeşili */
+    color: white;
+    padding: 20px;
+}
+
+.agent-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.avatar {
+    background: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+h1 { font-size: 1.2rem; }
+.status { font-size: 0.75rem; opacity: 0.8; }
+
+/* Mesajlaşma Alanı */
+#chat-messages {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background-image: radial-gradient(#e5eee5 1px, transparent 1px);
+    background-size: 20px 20px; /* Hafif noktalı arka plan */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.message {
+    max-width: 80%;
+    padding: 12px 16px;
+    border-radius: 15px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.ai-message {
+    background-color: #f1f8f1;
+    color: #2d5a27;
+    align-self: flex-start;
+    border-bottom-left-radius: 2px;
+}
+
+.user-message {
+    background-color: #4caf50;
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 2px;
+}
+
+/* Giriş Formu */
+form {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: #fff;
+    border-top: 1px solid #eee;
+    gap: 10px;
+}
+
+#user-input {
+    flex: 1;
+    border: 1px solid #ddd;
+    padding: 12px;
+    border-radius: 25px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#user-input:focus {
+    border-color: #4caf50;
+}
+
+.file-label {
+    color: #777;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.file-label:hover { color: #2d5a27; }
+
+#send-btn {
+    background-color: #2d5a27;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#send-btn:hover {
+    background-color: #4caf50;
+    transform: scale(1.05);
+}
+
+#how-to-use {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    font-size: medium;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#how-to-use:hover {
+    background-color: #45a049;
+    transform: scale(1.15);
+}
+
+#how-to-use:active {
+    transform: scale(1.08);
+}
+
+#how-to-use-text {
+    position: absolute;
+    top:200px;
+    right: 0;
+    width: 300px;
+    max-height: 400px;
+    overflow-y: auto;
+    background-color: white;
+    border: 2px solid #4caf50;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    font-size: 0.9rem;
+    line-height: 1.4;
+    visibility: hidden;
+    opacity: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.class-for-slideIn{
+    animation:slideIn 0.3s forwards;
+}
+
+.class-for-slideOut{
+    animation:slideOut 0.3s forwards;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        visibility: hidden;
+        right: 0;
+    }
+    to {
+        opacity: 1;
+        visibility: visible;
+        right:30px;
+    }
+}
+
+@keyframes slideOut {
+    from {
+        opacity: 1;
+        visibility: visible;
+        right:30px;
+    }
+    to {
+        opacity: 0;
+        visibility: hidden;
+        right:0;
+    }
+}
+
+hr {
+ border: none;
+  border-top: 3px double rgb(134, 220, 134);
+  color: rgb(134, 220, 134);
+  overflow: visible;
+  text-align: center;
+  width: 80%;
+  height: 3px;
+  
+}
+
+hr::after {
+  background: white;
+  content: "What is VegAgent?";
+  padding: 0 4px;
+  position: relative;
+  top: -13px;
+  color: rgb(134, 220, 134);
+  font-family: 'Times New Roman', Times, serif;
+
+}

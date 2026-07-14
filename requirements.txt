@@ -1,0 +1,9 @@
+Flask
+Flask-Cors
+google-genai
+beautifulsoup4
+pandas
+openpyxl
+pypdf
+requests
+python-dotenv
